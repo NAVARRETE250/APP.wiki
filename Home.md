@@ -19,3 +19,5 @@ A list of the technologies used on the project as a whole.
 
 ## Commits
 You can enter [this link](https://github.com/NAVARRETE250/APP/commits/PRO) to see all the commits from this branch.
+
+# [Git Use Guide](https://github.com/NAVARRETE250/DESKTOP/wiki/Git-use-guide)
